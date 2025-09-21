@@ -1,0 +1,57 @@
+:root{
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --primary: #0b63c6;
+  --muted: #556064;
+  --gap: 12px;
+  --radius: 10px;
+}
+
+/* Global */
+*{box-sizing:border-box}
+html,body{height:100%; margin:0; font-family: Inter, Arial, sans-serif; background:var(--bg); color:#102027}
+.top{padding:14px 16px 0 16px; text-align:center}
+h1{margin:0; font-size:1.4rem; font-weight:700}
+
+/* Layout */
+.content{padding:12px; max-width:960px; margin:0 auto}
+.controls{background:var(--card); padding:12px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+.row{display:flex; gap:var(--gap); flex-wrap:wrap; align-items:center}
+label{flex:1; min-width:120px; display:flex; flex-direction:column; font-size:0.95rem; color:var(--muted)}
+input{margin-top:8px; padding:10px; border-radius:8px; border:1px solid #d7dbe0; font-size:1rem}
+
+/* Buttons */
+.buttons{justify-content:center; margin-top:10px}
+button{padding:10px 14px; font-size:1rem; border-radius:10px; border:none; cursor:pointer}
+#dibujarBtn{background:var(--primary); color:white; min-width:120px}
+#resetBtn{background:transparent; color:var(--muted); border:1px solid #e0e6ef; min-width:100px}
+#guardarBtn{background:#28a745; color:white; min-width:140px}
+
+/* Viewer / Canvas */
+.viewer{margin-top:14px; display:flex; flex-direction:column; gap:12px}
+.canvas-wrap{background:var(--card); padding:6px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+canvas{
+  width:95vw;
+  max-width:980px;
+  height:88vh;
+  display:block;
+  margin:0 auto;
+  border-radius:8px;
+  background:linear-gradient(#ffffff,#f8fbff);
+  border:1px solid #e6ecf4;
+}
+
+/* Materiales table */
+.materiales{background:var(--card); padding:10px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+.materiales h3{margin:4px 0 8px 0; font-size:1rem}
+.materiales table{width:100%; border-collapse:collapse; font-size:0.95rem}
+.materiales td{padding:8px; border:1px solid #e6ecf4}
+.materiales td.value{text-align:right; font-weight:600}
+
+/* Responsive tweaks */
+@media(max-width:520px){
+  label{min-width:0}
+  .row{flex-direction:column}
+  #dibujarBtn, #resetBtn, #guardarBtn{width:100%}
+  canvas{height:92vh}
+}

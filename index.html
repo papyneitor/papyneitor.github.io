@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Estructura Layher</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="top">
+    <h1>Estructura Layher</h1>
+  </header>
+
+  <main class="content">
+    <section class="controls">
+      <div class="row">
+        <label>
+          Altura (m)
+          <input id="altura" type="number" min="0.1" step="0.1" value="6">
+        </label>
+
+        <label>
+          Ancho - Frente (m)
+          <input id="ancho" type="number" min="0.1" step="0.1" value="4">
+        </label>
+
+        <label>
+          Largo - Fondo (m)
+          <input id="largo" type="number" min="0.1" step="0.1" value="8">
+        </label>
+      </div>
+
+      <div class="row buttons">
+        <button id="dibujarBtn">Dibujar</button>
+        <button id="resetBtn" class="muted">Reset</button>
+        <button id="guardarBtn" class="save">Guardar JPG</button>
+      </div>
+    </section>
+
+    <!-- exportArea: ahora incluye el título + dibujo + materiales -->
+    <section id="exportArea">
+      <header class="top">
+        <h1>Estructura Layher</h1>
+      </header>
+
+      <div class="viewer">
+        <div class="canvas-wrap">
+          <canvas id="canvas"></canvas>
+        </div>
+
+        <div id="materiales" class="materiales"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- html2canvas (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
